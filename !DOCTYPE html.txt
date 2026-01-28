@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruce Miller | Automotive Operations & BDC Leader</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #222;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        header {
+            background: #0b1f33;
+            color: #fff;
+            padding: 60px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .contact {
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        section {
+            margin-bottom: 50px;
+        }
+        h2 {
+            border-bottom: 3px solid #0b1f33;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .job {
+            margin-bottom: 30px;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .job-meta {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+        footer {
+            background: #0b1f33;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Bruce Miller</h1>
+        <p>Automotive Operations & Performance Leader</p>
+        <div class="contact">
+            📞 609-276-0039 &nbsp; | &nbsp; 📧 bdcbruce169@gmail.com<br>
+            U.S. Army Veteran | Retired Police Officer
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>Executive Summary</h2>
+        <p>
+            Automotive operations and performance leader specializing in BDC execution, sales floor accountability,
+            and service department customer experience. Proven record of delivering top-1% national performance,
+            rapid conversion gains, and CSI improvement without adding headcount or increasing spend.
+            Trusted by senior leadership to stabilize execution, develop managers, and enforce CRM discipline
+            across sales and fixed operations.
+        </p>
+    </section>
+
+    <section>
+        <h2>Core Strengths</h2>
+        <ul>
+            <li>BDC & Internet Performance Optimization</li>
+            <li>Sales Floor Execution & Close Rate Improvement</li>
+            <li>Service Department Customer Experience & Retention</li>
+            <li>Consultative Sales & Needs-Based Protection Solutions</li>
+            <li>CRM Discipline & KPI Accountability</li>
+            <li>Lead Conversion, Show Rate & Follow-Up Control</li>
+            <li>Compliance-Driven Sales Execution (Licensed Insurance)</li>
+            <li>Sales ↔ Service Handoff Execution</li>
+            <li>Manager Coaching & Leadership Development</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Automotive Experience</h2>
+
+        <div class="job">
+            <div class="job-title">Corporate Sales Trainer – Elite BDC (Remote)</div>
+            <div class="job-meta">July 2024 – June 2025</div>
+            <ul>
+                <li>Delivered live production coaching to BDC agents and managers nationwide</li>
+                <li>Established CRM execution standards, call handling SOPs, and KPI accountability</li>
+                <li>Improved lead response consistency, appointment conversion, and show rates</li>
+                <li>Accelerated new-hire ramp-up while improving veteran agent performance</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Business Development Manager – Ciocca Automotive Group</div>
+            <div class="job-meta">Atlantic City, NJ | July 2024 – June 2025</div>
+            <ul>
+                <li>Led a high-performing BDC team consistently exceeding performance metrics</li>
+                <li>Enforced structured follow-up cadence and CRM compliance</li>
+                <li>Drove measurable gains in appointment set, show rate, and revenue impact</li>
+                <li>Operational bridge between sales managers, service advisors, and executive leadership</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Sales Manager – Matt Blatt Dealerships</div>
+            <div class="job-meta">Toms River, NJ | June 2021 – November 2021</div>
+            <ul>
+                <li>Increased internet close rate 50% in under 60 days</li>
+                <li>Implemented CRM accountability and manager-led coaching</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Sales Consultant / Lead BDR – Burns Automotive Group</div>
+            <div class="job-meta">Marlton, NJ | February 2019 – January 2021</div>
+            <ul>
+                <li>Ranked top 1% nationally in BDC agent performance</li>
+                <li>Recognized for elite phone skills, CRM execution, and customer trust</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Insurance Experience</h2>
+        <div class="job">
+            <div class="job-title">Licensed Insurance Producer – Globe Life (Remote)</div>
+            <div class="job-meta">July 2025 – Present</div>
+            <ul>
+                <li>Multi-state Life & Health producer delivering compliant, needs-based solutions</li>
+                <li>High-volume inbound and outbound phone sales with disciplined CRM execution</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Leadership & Operations</h2>
+        <ul>
+            <li><strong>Asset Protection Specialist – Walmart</strong> (2022 – 2023)</li>
+            <li><strong>Police Officer / Supervising Firearms Instructor</strong> – Lawrence Township PD (1994 – 2019)</li>
+            <li><strong>Combat Engineer</strong> – United States Army (Operation Desert Storm)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Education & Certifications</h2>
+        <ul>
+            <li>U.S. Army Drill Sergeant Academy – Leadership Development</li>
+            <li>College Studies in Law Enforcement – Northwestern University</li>
+            <li>Certified Firearms Instructor (Lifetime)</li>
+            <li>Life & Health Insurance License (Multi-State)</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    © Bruce Miller | Automotive Operations & Performance Leadership
+</footer>
+
+</body>
+</html>
